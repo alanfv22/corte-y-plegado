@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const l = require\\('c:/Users/alanf/Desktop/Corte y Plegado/node_modules/lucide-react'\\); ['Trash2','Settings','RotateCcw','Plus','ArrowLeft','Save'].forEach\\(n => console.log\\(n, !!l[n]\\)\\)\")"
+    ]
+  }
+}
